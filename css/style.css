@@ -223,9 +223,12 @@ img {
         max-width: 768px;
     }
     
-    .button,
+    .button {
+        width: 55%;
+    }
+
     .intro,
     .slidedown {
-        width: 40%;
+        width: 80%;
     }
 }
